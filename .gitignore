@@ -1,0 +1,22 @@
+# Environment and credentials
+.env
+.env.*
+!.env.example
+*.pem
+*.p12
+*.key
+
+# Dependency and build output
+node_modules/
+.venv/
+venv/
+dist/
+build/
+coverage/
+*.log
+
+# Editor and operating-system files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
